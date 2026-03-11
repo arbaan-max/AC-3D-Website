@@ -34,7 +34,7 @@ export default function Loader({ progress, isComplete }: LoaderProps) {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
-            AURA CLIMATE SYSTEMS
+            ARBAAN AC CLIMATE SYSTEMS
           </motion.div>
 
           <motion.div
@@ -62,10 +62,10 @@ export default function Loader({ progress, isComplete }: LoaderProps) {
             {progress < 30
               ? 'INITIALIZING SEQUENCE'
               : progress < 70
-              ? 'LOADING ASSETS'
-              : progress < 100
-              ? 'PREPARING EXPERIENCE'
-              : 'READY'}
+                ? 'LOADING ASSETS'
+                : progress < 100
+                  ? 'PREPARING EXPERIENCE'
+                  : 'READY'}
           </motion.div>
         </motion.div>
       )}

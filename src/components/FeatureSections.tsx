@@ -8,7 +8,7 @@ const features = [
         tag: 'TECHNOLOGY',
         title: 'ENGINEERED\nAT THE\nMOLECULAR LEVEL.',
         description:
-            'Our proprietary NanoFlow™ compressor operates at frequencies below the threshold of human hearing. Combined with titanium-coated micro-fins and a brushless DC inverter motor, AURA systems deliver maximum cooling with minimum energy.',
+            'Our proprietary NanoFlow™ compressor operates at frequencies below the threshold of human hearing. Combined with titanium-coated micro-fins and a brushless DC inverter motor, ARBAAN AC systems deliver maximum cooling with minimum energy.',
         specs: [
             { label: 'NOISE FLOOR', value: '19 dB' },
             { label: 'ENERGY RATING', value: 'A+++' },
@@ -20,7 +20,7 @@ const features = [
         tag: 'DESIGN',
         title: 'INVISIBLE BY\nINTENTION.',
         description:
-            'Every AURA unit is designed to vanish into your architecture. A seamless matte finish, no visible vents, and a profile thinner than a picture frame. Available in 12 colorways to match any interior palette — or custom-finished to your exact specification.',
+            'Every ARBAAN AC unit is designed to vanish into your architecture. A seamless matte finish, no visible vents, and a profile thinner than a picture frame. Available in 12 colorways to match any interior palette — or custom-finished to your exact specification.',
         specs: [
             { label: 'THICKNESS', value: '16.8 cm' },
             { label: 'FINISHES', value: '12+' },
@@ -32,7 +32,7 @@ const features = [
         tag: 'EXPERIENCE',
         title: 'YOUR CLIMATE,\nYOUR RULES.',
         description:
-            'The AURA app learns your preferences over time. Geo-fencing activates cooling before you arrive home. Sleep mode adjusts temperature through the night based on your sleep cycle. It\'s not smart — it\'s intuitive.',
+            'The ARBAAN AC app learns your preferences over time. Geo-fencing activates cooling before you arrive home. Sleep mode adjusts temperature through the night based on your sleep cycle. It\'s not smart — it\'s intuitive.',
         specs: [
             { label: 'SENSORS', value: '14' },
             { label: 'RESPONSE TIME', value: '0.8s' },

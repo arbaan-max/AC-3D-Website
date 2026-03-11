@@ -20,13 +20,13 @@ export default function AboutSection() {
                     viewport={{ once: true, margin: '-100px' }}
                     transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
                 >
-                    <span className="section-tag">ABOUT AURA</span>
+                    <span className="section-tag">ABOUT ARBAAN AC</span>
                     <h2 className="section-heading">
                         REDEFINING THE<br />AIR YOU BREATHE.
                     </h2>
                     <div className="about-divider" />
                     <p className="about-text">
-                        Founded in 2014, AURA Climate Systems was born from a singular obsession:
+                        Founded in 2014, ARBAAN AC Climate Systems was born from a singular obsession:
                         that the air surrounding you should be as meticulously crafted as the
                         spaces you inhabit.
                     </p>
@@ -36,7 +36,7 @@ export default function AboutSection() {
                         to anticipate your comfort before you even think about it.
                     </p>
                     <p className="about-text">
-                        Every AURA system is designed by our in-house team of thermal engineers,
+                        Every ARBAAN AC system is designed by our in-house team of thermal engineers,
                         acousticians, and industrial designers. Because climate control isn&apos;t
                         just a utility. It&apos;s an experience.
                     </p>

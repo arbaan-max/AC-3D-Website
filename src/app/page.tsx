@@ -117,7 +117,7 @@ export default function Home() {
         transition={{ duration: 0.8, delay: 0.2 }}
       >
         <div className="nav-brand">
-          AURA<span>.</span>
+          ARBAAN AC<span>.</span>
         </div>
         <ul className="nav-links">
           <li><a href="#technology" data-hoverable="true">Technology</a></li>
@@ -159,7 +159,7 @@ export default function Home() {
           <div className="footer-top">
             <div className="footer-brand-col">
               <div className="footer-brand-name">
-                AURA<span>.</span>
+                ARBAAN AC<span>.</span>
               </div>
               <p className="footer-brand-text">
                 Redefining climate control through precision engineering,
@@ -204,7 +204,7 @@ export default function Home() {
 
           <div className="footer-bottom">
             <span className="footer-copy">
-              © 2026 AURA CLIMATE SYSTEMS. ALL RIGHTS RESERVED.
+              © 2026 ARBAAN AC CLIMATE SYSTEMS. ALL RIGHTS RESERVED.
             </span>
             <span className="footer-tagline">
               DESIGNED IN BANGALORE. ENGINEERED FOR THE WORLD.

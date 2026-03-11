@@ -52,7 +52,7 @@ export default function ContactSection() {
                         <div className="contact-info-item">
                             <span className="contact-info-label">PHONE</span>
                             <a href="tel:+18005552782" className="contact-info-value" data-hoverable="true">
-                                +1 (800) 555-AURA
+                                +1 (800) 555-ARBAAN AC
                             </a>
                         </div>
                         <div className="contact-info-item">
@@ -92,6 +92,7 @@ export default function ContactSection() {
                                     value={formState.name}
                                     onChange={handleChange}
                                     required
+                                    suppressHydrationWarning
                                 />
                             </div>
                             <div className="form-group">
@@ -105,6 +106,7 @@ export default function ContactSection() {
                                     value={formState.email}
                                     onChange={handleChange}
                                     required
+                                    suppressHydrationWarning
                                 />
                             </div>
                         </div>
@@ -119,6 +121,7 @@ export default function ContactSection() {
                                     placeholder="+1 (555) 000-0000"
                                     value={formState.phone}
                                     onChange={handleChange}
+                                    suppressHydrationWarning
                                 />
                             </div>
                             <div className="form-group">
